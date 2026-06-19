@@ -1,0 +1,382 @@
+{
+  "customers": [
+    {
+      "customer_id": "CUST001",
+      "name": "Emily Carter",
+      "email": "emily.carter@gmail.com",
+      "phone": "+1-555-0101",
+      "account_standing": "good",
+      "member_since": "2021-03-15",
+      "orders": [
+        {
+          "order_id": "ORD-10001",
+          "product": "Wireless Noise-Cancelling Headphones",
+          "category": "electronics",
+          "price": 249.99,
+          "purchase_date": "2026-06-01",
+          "status": "delivered",
+          "condition": "unused",
+          "discount_percent": 10,
+          "has_original_packaging": true
+        }
+      ],
+      "refund_history": [
+        {
+          "order_id": "ORD-10001",
+          "date": "2026-06-19",
+          "amount": 249.99,
+          "outcome": "approved - full",
+          "reason": "Customer return within 15-day window for electronics"
+        },
+        {
+          "order_id": "ORD-10001",
+          "date": "2026-06-19",
+          "amount": 0,
+          "outcome": "denied",
+          "reason": "Customer has already exceeded the refund limit for the 6-month period"
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST002",
+      "name": "James Thornton",
+      "email": "james.thornton@outlook.com",
+      "phone": "+1-555-0102",
+      "account_standing": "good",
+      "member_since": "2019-07-22",
+      "orders": [
+        {
+          "order_id": "ORD-10002",
+          "product": "Running Shoes - Nike Air Max",
+          "category": "footwear",
+          "price": 129.99,
+          "purchase_date": "2026-05-10",
+          "status": "delivered",
+          "condition": "used",
+          "discount_percent": 0,
+          "has_original_packaging": false
+        }
+      ],
+      "refund_history": [
+        {
+          "order_id": "ORD-8801",
+          "date": "2026-01-15",
+          "amount": 89.99,
+          "outcome": "approved"
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST003",
+      "name": "Sophia Patel",
+      "email": "sophia.patel@yahoo.com",
+      "phone": "+1-555-0103",
+      "account_standing": "vip",
+      "member_since": "2018-11-05",
+      "orders": [
+        {
+          "order_id": "ORD-10003",
+          "product": "4K Smart TV - 55 inch",
+          "category": "electronics",
+          "price": 699.99,
+          "purchase_date": "2026-06-10",
+          "status": "delivered",
+          "condition": "damaged",
+          "discount_percent": 5,
+          "has_original_packaging": true
+        }
+      ],
+      "refund_history": []
+    },
+    {
+      "customer_id": "CUST004",
+      "name": "Marcus Williams",
+      "email": "marcus.williams@gmail.com",
+      "phone": "+1-555-0104",
+      "account_standing": "flagged",
+      "member_since": "2022-02-18",
+      "orders": [
+        {
+          "order_id": "ORD-10004",
+          "product": "Coffee Maker - Premium",
+          "category": "appliances",
+          "price": 89.99,
+          "purchase_date": "2026-05-20",
+          "status": "delivered",
+          "condition": "unused",
+          "discount_percent": 0,
+          "has_original_packaging": true
+        }
+      ],
+      "refund_history": [
+        {
+          "order_id": "ORD-8501",
+          "date": "2025-12-10",
+          "amount": 45.99,
+          "outcome": "approved"
+        },
+        {
+          "order_id": "ORD-8901",
+          "date": "2026-03-05",
+          "amount": 120.0,
+          "outcome": "approved"
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST005",
+      "name": "Olivia Zhang",
+      "email": "olivia.zhang@gmail.com",
+      "phone": "+1-555-0105",
+      "account_standing": "good",
+      "member_since": "2020-06-30",
+      "orders": [
+        {
+          "order_id": "ORD-10005",
+          "product": "Yoga Mat Premium",
+          "category": "fitness",
+          "price": 45.99,
+          "purchase_date": "2026-04-01",
+          "status": "delivered",
+          "condition": "unused",
+          "discount_percent": 0,
+          "has_original_packaging": true
+        }
+      ],
+      "refund_history": []
+    },
+    {
+      "customer_id": "CUST006",
+      "name": "Daniel Rivera",
+      "email": "daniel.rivera@hotmail.com",
+      "phone": "+1-555-0106",
+      "account_standing": "good",
+      "member_since": "2023-01-12",
+      "orders": [
+        {
+          "order_id": "ORD-10006",
+          "product": "Adobe Creative Suite - Annual License",
+          "category": "digital_download",
+          "price": 599.99,
+          "purchase_date": "2026-06-05",
+          "status": "delivered",
+          "condition": "digital",
+          "discount_percent": 0,
+          "has_original_packaging": false
+        }
+      ],
+      "refund_history": []
+    },
+    {
+      "customer_id": "CUST007",
+      "name": "Priya Krishnamurthy",
+      "email": "priya.krishnamurthy@gmail.com",
+      "phone": "+1-555-0107",
+      "account_standing": "good",
+      "member_since": "2021-09-08",
+      "orders": [
+        {
+          "order_id": "ORD-10007",
+          "product": "Winter Jacket - North Face",
+          "category": "clothing",
+          "price": 189.99,
+          "purchase_date": "2026-06-12",
+          "status": "delivered",
+          "condition": "unused",
+          "discount_percent": 50,
+          "has_original_packaging": true
+        }
+      ],
+      "refund_history": []
+    },
+    {
+      "customer_id": "CUST008",
+      "name": "Robert Anderson",
+      "email": "robert.anderson@gmail.com",
+      "phone": "+1-555-0108",
+      "account_standing": "good",
+      "member_since": "2020-04-17",
+      "orders": [
+        {
+          "order_id": "ORD-10008",
+          "product": "Gaming Laptop - ASUS ROG",
+          "category": "electronics",
+          "price": 1499.99,
+          "purchase_date": "2026-06-08",
+          "status": "delivered",
+          "condition": "unused",
+          "discount_percent": 8,
+          "has_original_packaging": true
+        }
+      ],
+      "refund_history": []
+    },
+    {
+      "customer_id": "CUST009",
+      "name": "Aisha Johnson",
+      "email": "aisha.johnson@yahoo.com",
+      "phone": "+1-555-0109",
+      "account_standing": "good",
+      "member_since": "2022-08-23",
+      "orders": [
+        {
+          "order_id": "ORD-10009",
+          "product": "Skincare Set - Luxury Bundle",
+          "category": "beauty",
+          "price": 159.99,
+          "purchase_date": "2026-05-05",
+          "status": "delivered",
+          "condition": "used",
+          "discount_percent": 15,
+          "has_original_packaging": false
+        }
+      ],
+      "refund_history": [
+        {
+          "order_id": "ORD-9001",
+          "date": "2026-02-14",
+          "amount": 75.5,
+          "outcome": "approved"
+        },
+        {
+          "order_id": "ORD-9201",
+          "date": "2026-04-01",
+          "amount": 39.99,
+          "outcome": "approved"
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST010",
+      "name": "Kevin O'Brien",
+      "email": "kevin.obrien@gmail.com",
+      "phone": "+1-555-0110",
+      "account_standing": "good",
+      "member_since": "2019-12-01",
+      "orders": [
+        {
+          "order_id": "ORD-10010",
+          "product": "Mechanical Keyboard - Keychron K8",
+          "category": "electronics",
+          "price": 99.99,
+          "purchase_date": "2026-05-28",
+          "status": "delivered",
+          "condition": "unused",
+          "discount_percent": 0,
+          "has_original_packaging": false
+        }
+      ],
+      "refund_history": []
+    },
+    {
+      "customer_id": "CUST011",
+      "name": "Maria Garcia",
+      "email": "maria.garcia@gmail.com",
+      "phone": "+1-555-0111",
+      "account_standing": "good",
+      "member_since": "2021-05-14",
+      "orders": [
+        {
+          "order_id": "ORD-10011",
+          "product": "Instant Pot Duo 7-in-1",
+          "category": "appliances",
+          "price": 99.95,
+          "purchase_date": "2026-06-15",
+          "status": "delivered",
+          "condition": "unused",
+          "discount_percent": 0,
+          "has_original_packaging": true
+        }
+      ],
+      "refund_history": []
+    },
+    {
+      "customer_id": "CUST012",
+      "name": "Tyler Brooks",
+      "email": "tyler.brooks@outlook.com",
+      "phone": "+1-555-0112",
+      "account_standing": "good",
+      "member_since": "2023-03-27",
+      "orders": [
+        {
+          "order_id": "ORD-10012",
+          "product": "Bluetooth Speaker - JBL Charge 5",
+          "category": "electronics",
+          "price": 149.99,
+          "purchase_date": "2026-06-04",
+          "status": "delivered",
+          "condition": "unused",
+          "discount_percent": 20,
+          "has_original_packaging": true
+        }
+      ],
+      "refund_history": []
+    },
+    {
+      "customer_id": "CUST013",
+      "name": "Natasha Ivanova",
+      "email": "natasha.ivanova@gmail.com",
+      "phone": "+1-555-0113",
+      "account_standing": "good",
+      "member_since": "2020-10-03",
+      "orders": [
+        {
+          "order_id": "ORD-10013",
+          "product": "Organic Vitamin Bundle",
+          "category": "health",
+          "price": 79.99,
+          "purchase_date": "2025-12-01",
+          "status": "delivered",
+          "condition": "opened",
+          "discount_percent": 0,
+          "has_original_packaging": false
+        }
+      ],
+      "refund_history": []
+    },
+    {
+      "customer_id": "CUST014",
+      "name": "Liam Foster",
+      "email": "liam.foster@gmail.com",
+      "phone": "+1-555-0114",
+      "account_standing": "good",
+      "member_since": "2022-07-19",
+      "orders": [
+        {
+          "order_id": "ORD-10014",
+          "product": "Standing Desk - FlexiSpot E7",
+          "category": "furniture",
+          "price": 449.99,
+          "purchase_date": "2026-06-03",
+          "status": "delivered",
+          "condition": "damaged_in_transit",
+          "discount_percent": 0,
+          "has_original_packaging": true
+        }
+      ],
+      "refund_history": []
+    },
+    {
+      "customer_id": "CUST015",
+      "name": "Zoe Campbell",
+      "email": "zoe.campbell@yahoo.com",
+      "phone": "+1-555-0115",
+      "account_standing": "good",
+      "member_since": "2024-01-08",
+      "orders": [
+        {
+          "order_id": "ORD-10015",
+          "product": "iPhone 15 Pro - 256GB",
+          "category": "electronics",
+          "price": 1199.99,
+          "purchase_date": "2026-06-14",
+          "status": "delivered",
+          "condition": "unused",
+          "discount_percent": 0,
+          "has_original_packaging": true
+        }
+      ],
+      "refund_history": []
+    }
+  ]
+}
